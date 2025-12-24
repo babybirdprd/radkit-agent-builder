@@ -5,7 +5,8 @@ members = [
     "packages/web",
     "packages/desktop",
     "packages/mobile",
-    "packages/api",
+    "packages/api", "packages/agent-builder",
+    "packages/agent-builder",
 ]
 
 [workspace.dependencies]
